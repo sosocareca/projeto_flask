@@ -75,7 +75,7 @@ def remover_aluno(id_aluno):
 @app.route("/curso/")
 def listar_cursos():
     cursos = curso_service.listar()
-    return render_template("curso/lista.html", cursos=cursos)
+    return render_template("curso/listar.html", cursos=cursos)
 
 @app.route("/curso/novo")
 def novo_curso():
